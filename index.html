@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Задание 1, 2, 3</h1>
+    <button type="button" class="btn">
+      <div class="btn-text">Размер экрана здесь</div>
+      <div class="btn-icon">
+        <svg
+          class="click_one visible"
+          xmlns="http://www.w3.org/2000/svg"
+          width="25"
+          height="25"
+          fill="currentColor"
+          class="bi bi-arrow-down-left-circle"
+          viewBox="0 0 16 16"
+        >
+          <path
+            fill-rule="evenodd"
+            d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-5.904-2.854a.5.5 0 1 1 .707.708L6.707 9.95h2.768a.5.5 0 1 1 0 1H5.5a.5.5 0 0 1-.5-.5V6.475a.5.5 0 1 1 1 0v2.768z"
+          />
+        </svg>
+        <svg
+          class="click_two hidden"
+          xmlns="http://www.w3.org/2000/svg"
+          width="25"
+          height="25"
+          fill="currentColor"
+          class="bi bi-arrow-down-left-circle-fill"
+          viewBox="0 0 16 16"
+        >
+          <path
+            d="M16 8A8 8 0 1 0 0 8a8 8 0 0 0 16 0m-5.904-2.803a.5.5 0 1 1 .707.707L6.707 10h2.768a.5.5 0 0 1 0 1H5.5a.5.5 0 0 1-.5-.5V6.525a.5.5 0 0 1 1 0v2.768z"
+          />
+        </svg>
+      </div>
+    </button>
+    <div class="chat-container">
+      <h2>Чат с эхо‑сервером</h2>
+      <div class="input-area">
+        <input
+          type="text"
+          id="messageInput"
+          placeholder="Здесь вводится текст сообщения"
+        />
+        <button id="sendButton">Отправить</button>
+      </div>
+      <div class="messages" id="messages">
+        <button id="geoButton">Гео‑локация</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
